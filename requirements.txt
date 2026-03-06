@@ -1,0 +1,13 @@
+anthropic>=0.49.0
+yfinance>=0.2.50
+pandas-ta>=0.3.14b0
+ccxt>=4.4.0
+finnhub-python>=2.4.20
+python-telegram-bot[job-queue]>=21.0
+apscheduler>=3.10.4
+pandas>=2.0.0
+numpy>=1.24.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+rich>=13.7.0
+pytz>=2024.1
